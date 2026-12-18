@@ -1,0 +1,152 @@
+================================================================================
+STEP 6: FUND MASTER EXPLORATION
+
+Unique fund_house (10):
+- Aditya Birla Sun Life MF
+- Axis Mutual Fund
+- DSP Mutual Fund
+- HDFC Mutual Fund
+- ICICI Prudential MF
+- Kotak Mahindra MF
+- Mirae Asset MF
+- Nippon India MF
+- SBI Mutual Fund
+- UTI Mutual Fund
+
+Unique category (2):
+- Debt
+- Equity
+
+Unique sub_category (12):
+- ELSS
+- Flexi Cap
+- Gilt
+- Index
+- Index/ETF
+- Large & Mid Cap
+- Large Cap
+- Liquid
+- Mid Cap
+- Short Duration
+- Small Cap
+- Value
+
+Unique plan (2):
+- Direct
+- Regular
+
+Unique risk_category (5):
+- High
+- Low
+- Moderate
+- Moderately High
+- Very High
+
+Unique sebi_category_code (9):
+- DC01
+- DC02
+- EC01
+- EC02
+- EC03
+- EC04
+- EC05
+- EC06
+- EI01
+
+Unique risk_grade in 07_scheme_performance (5):
+- High
+- Low
+- Moderate
+- Moderately High
+- Very High
+
+Unique fund_house in 03_aum_by_fund_house (10):
+- Aditya Birla Sun Life MF
+- Axis Mutual Fund
+- DSP Mutual Fund
+- HDFC Mutual Fund
+- ICICI Prudential MF
+- Kotak Mahindra MF
+- Mirae Asset MF
+- Nippon India MF
+- SBI Mutual Fund
+- UTI Mutual Fund
+
+AMFI CODE STRUCTURE (01_fund_master):
+- Total rows: 40 | Unique amfi_code: 40
+- Min: 100016 | Max: 149324
+- Digit lengths: {6: 40}
+- 3-digit prefixes: {'100': 3, '101': 3, '102': 3, '118': 5, '119': 9, '120': 9, '125': 2, '148': 3, '149': 3}
+- Plan counts: {'Regular': 32, 'Direct': 8}
+
+All schemes in 01_fund_master:
+ amfi_code               fund_house                                           scheme_name    plan category    sub_category   risk_category sebi_category_code
+    100016         HDFC Mutual Fund             HDFC Top 100 Fund - Regular Plan - Growth Regular   Equity       Large Cap        Moderate               EC01
+    100025         HDFC Mutual Fund          HDFC Short Term Debt Fund - Regular - Growth Regular     Debt  Short Duration             Low               DC02
+    100033         HDFC Mutual Fund    HDFC Mid-Cap Opportunities Fund - Regular - Growth Regular   Equity         Mid Cap            High               EC02
+    101206 Aditya Birla Sun Life MF         ABSL Frontline Equity Fund - Regular - Growth Regular   Equity       Large Cap        Moderate               EC01
+    101207 Aditya Birla Sun Life MF                ABSL Small Cap Fund - Regular - Growth Regular   Equity       Small Cap       Very High               EC03
+    101208 Aditya Birla Sun Life MF                   ABSL Liquid Fund - Regular - Growth Regular     Debt          Liquid             Low               DC01
+    102885          UTI Mutual Fund            UTI Nifty 50 Index Fund - Regular - Growth Regular   Equity           Index        Moderate               EI01
+    102886          UTI Mutual Fund                   UTI Mid Cap Fund - Regular - Growth Regular   Equity         Mid Cap            High               EC02
+    102887          UTI Mutual Fund                 UTI Flexi Cap Fund - Regular - Growth Regular   Equity       Flexi Cap Moderately High               EC04
+    118632          Nippon India MF        Nippon India Large Cap Fund - Regular - Growth Regular   Equity       Large Cap        Moderate               EC01
+    118633          Nippon India MF         Nippon India Large Cap Fund - Direct - Growth  Direct   Equity       Large Cap        Moderate               EC01
+    118634          Nippon India MF        Nippon India Small Cap Fund - Regular - Growth Regular   Equity       Small Cap       Very High               EC03
+    118635          Nippon India MF                        Nippon India ETF Nifty 50 BeES  Direct   Equity       Index/ETF        Moderate               EI01
+    118636          Nippon India MF  Nippon India Gilt Securities Fund - Regular - Growth Regular     Debt            Gilt             Low               DC02
+    119092         Axis Mutual Fund                 Axis Bluechip Fund - Regular - Growth Regular   Equity       Large Cap        Moderate               EC01
+    119093         Axis Mutual Fund                  Axis Bluechip Fund - Direct - Growth  Direct   Equity       Large Cap        Moderate               EC01
+    119094         Axis Mutual Fund                   Axis Midcap Fund - Regular - Growth Regular   Equity         Mid Cap            High               EC02
+    119095         Axis Mutual Fund                Axis Small Cap Fund - Regular - Growth Regular   Equity       Small Cap       Very High               EC03
+    119120          SBI Mutual Fund          SBI Magnum Gilt Fund - Regular Plan - Growth Regular     Debt            Gilt             Low               DC02
+    119551          SBI Mutual Fund             SBI Bluechip Fund - Regular Plan - Growth Regular   Equity       Large Cap        Moderate               EC01
+    119552          SBI Mutual Fund              SBI Bluechip Fund - Direct Plan - Growth  Direct   Equity       Large Cap        Moderate               EC01
+    119598          SBI Mutual Fund            SBI Small Cap Fund - Regular Plan - Growth Regular   Equity       Small Cap       Very High               EC03
+    119599          SBI Mutual Fund             SBI Small Cap Fund - Direct Plan - Growth  Direct   Equity       Small Cap       Very High               EC03
+    120503      ICICI Prudential MF            ICICI Pru Bluechip Fund - Regular - Growth Regular   Equity       Large Cap        Moderate               EC01
+    120504      ICICI Prudential MF             ICICI Pru Bluechip Fund - Direct - Growth  Direct   Equity       Large Cap        Moderate               EC01
+    120505      ICICI Prudential MF              ICICI Pru Midcap Fund - Regular - Growth Regular   Equity         Mid Cap            High               EC02
+    120506      ICICI Prudential MF     ICICI Pru Value Discovery Fund - Regular - Growth Regular   Equity           Value Moderately High               EC06
+    120507      ICICI Prudential MF              ICICI Pru Liquid Fund - Regular - Growth Regular     Debt          Liquid             Low               DC01
+    120841        Kotak Mahindra MF                Kotak Bluechip Fund - Regular - Growth Regular   Equity       Large Cap        Moderate               EC01
+    120842        Kotak Mahindra MF         Kotak Emerging Equity Fund - Regular - Growth Regular   Equity         Mid Cap            High               EC02
+    120843        Kotak Mahindra MF                Kotak Flexicap Fund - Regular - Growth Regular   Equity       Flexi Cap Moderately High               EC04
+    120844        Kotak Mahindra MF                  Kotak Liquid Fund - Regular - Growth Regular     Debt          Liquid             Low               DC01
+    125497         HDFC Mutual Fund              HDFC Top 100 Fund - Direct Plan - Growth  Direct   Equity       Large Cap        Moderate               EC01
+    125498         HDFC Mutual Fund     HDFC Mid-Cap Opportunities Fund - Direct - Growth  Direct   Equity         Mid Cap            High               EC02
+    148567           Mirae Asset MF         Mirae Asset Large Cap Fund - Regular - Growth Regular   Equity       Large Cap        Moderate               EC01
+    148568           Mirae Asset MF Mirae Asset Emerging Bluechip Fund - Regular - Growth Regular   Equity Large & Mid Cap Moderately High               EC04
+    148569           Mirae Asset MF         Mirae Asset Tax Saver Fund - Regular - Growth Regular   Equity            ELSS            High               EC05
+    149322          DSP Mutual Fund            DSP Top 100 Equity Fund - Regular - Growth Regular   Equity       Large Cap        Moderate               EC01
+    149323          DSP Mutual Fund                    DSP Midcap Fund - Regular - Growth Regular   Equity         Mid Cap            High               EC02
+    149324          DSP Mutual Fund                 DSP Small Cap Fund - Regular - Growth Regular   Equity       Small Cap       Very High               EC03
+
+================================================================================
+STEP 7: AMFI CODE VALIDATION & DATA QUALITY CHECKS
+01_fund_master unique amfi_code: 40
+02_nav_history unique amfi_code: 40
+In fund_master but missing from nav_history (0): []
+In nav_history but missing from fund_master (0): []
+
+02_nav_history date range: 2022-01-03 to 2026-05-29
+Rows per scheme: min=1150, max=1150, distinct_counts=1
+Duplicate (amfi_code, date) rows: 0
+Non-positive NAV rows: 0
+Missing NAV rows: 0
+
+04_monthly_sip_inflows null yoy_growth_pct (12): ['2022-01', '2022-02', '2022-03', '2022-04', '2022-05', '2022-06', '2022-07', '2022-08', '2022-09', '2022-10', '2022-11', '2022-12']
+
+Cross-table AMFI code check vs 01_fund_master:
+- 07_scheme_performance: unique=40, missing_from_table=0, extra_not_in_master=0
+- 08_investor_transactions: unique=40, missing_from_table=0, extra_not_in_master=0
+- 09_portfolio_holdings: unique=34, missing_from_table=6, extra_not_in_master=0
+  Missing: [100025, 101208, 118636, 119120, 120507, 120844]
+
+Live NAV CSV cross-check vs 01_fund_master:
+- 118632 | live=Nippon India Large Cap Fund - Direct Plan - Growth Option | csv=Nippon India Large Cap Fund - Regular - Growth
+- 119092 | live=HDFC Money Market Fund - Direct Plan - Growth Option | csv=Axis Bluechip Fund - Regular - Growth
+- 119551 | live=Aditya Birla Sun Life Banking & PSU Debt Fund - Direct Plan - IDCW-Re-investment | csv=SBI Bluechip Fund - Regular Plan - Growth
+- 120503 | live=Axis ELSS- Tax Saver Fund - Direct Plan - Growth Option | csv=ICICI Pru Bluechip Fund - Regular - Growth
+- 120841 | live=Quant Mid Cap Fund - Direct Plan - Growth Option | csv=Kotak Bluechip Fund - Regular - Growth
+- 125497 | live=SBI SMALL CAP FUND - Direct Plan - Growth | csv=HDFC Top 100 Fund - Direct Plan - Growth
