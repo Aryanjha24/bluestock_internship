@@ -1,0 +1,24 @@
+=== DAY 2 DATA CLEANING REPORT ===
+
+[01_fund_master] raw=40 -> clean=40 | dups_dropped=0 | bad_launch_dates=0 | ter_outside_0.1_2.5=0
+[02_nav_history] raw=46000 -> clean=64320 (calendar 2022-01-03..2026-05-29) | bad_keys=0 | dups_dropped=0 | raw_null_nav=0 | non_pos_nav_replaced=0 | ffilled_weekend_holiday_rows=18320 | leading_nulls_dropped=0 | min_nav=26.1366 | max_nav=4268.5497
+[03_aum_by_fund_house] raw=90 -> clean=90 | dups_dropped=0 | unit_mismatch_gt_0.01=0
+[04_monthly_sip_inflows] raw=48 -> clean=48 | dups_dropped=0 | null_yoy_preserved=12
+[05_category_inflows] raw=144 -> clean=144 | dups_dropped=0 | unique_categories=12
+[06_industry_folio_count] raw=21 -> clean=21 | dups_dropped=0 | max_rounding_drift_cr=0.01
+[07_scheme_performance] raw=40 -> clean=40 | non_numeric_coerced=None | ter_min=0.55% | ter_max=1.64% | ter_outside_0.1_2.5=0 | rows_flagged=10
+   FLAG 101208 (ABSL Liquid Fund - Regular - Growth): HIGH_SHARPE_OUTLIER
+   FLAG 118633 (Nippon India Large Cap Fund - Direct - Growth): DIRECT_LOWER_3YR_THAN_REGULAR;BENCHMARK_MISMATCH_VS_PAIR
+   FLAG 119093 (Axis Bluechip Fund - Direct - Growth): DIRECT_LOWER_5YR_THAN_REGULAR;BENCHMARK_MISMATCH_VS_PAIR
+   FLAG 119552 (SBI Bluechip Fund - Direct Plan - Growth): DIRECT_LOWER_3YR_THAN_REGULAR;DIRECT_LOWER_5YR_THAN_REGULAR;BENCHMARK_MISMATCH_VS_PAIR
+   FLAG 119599 (SBI Small Cap Fund - Direct Plan - Growth): DIRECT_LOWER_3YR_THAN_REGULAR;BENCHMARK_MISMATCH_VS_PAIR
+   FLAG 120504 (ICICI Pru Bluechip Fund - Direct - Growth): BENCHMARK_MISMATCH_VS_PAIR
+   FLAG 120507 (ICICI Pru Liquid Fund - Regular - Growth): HIGH_SHARPE_OUTLIER
+   FLAG 120844 (Kotak Liquid Fund - Regular - Growth): HIGH_SHARPE_OUTLIER
+   FLAG 125497 (HDFC Top 100 Fund - Direct Plan - Growth): DIRECT_LOWER_3YR_THAN_REGULAR;BENCHMARK_MISMATCH_VS_PAIR
+   FLAG 125498 (HDFC Mid-Cap Opportunities Fund - Direct - Growth): DIRECT_LOWER_3YR_THAN_REGULAR;DIRECT_LOWER_5YR_THAN_REGULAR;BENCHMARK_MISMATCH_VS_PAIR
+[08_investor_transactions] raw=32778 -> clean=32778 | bad_dates=0 | invalid_amt_dropped=0 | exact_dups_dropped=0 | raw_tx_types={'SIP': 19716, 'Lumpsum': 8095, 'Redemption': 4967} | unexpected_tx=None | kyc_counts={'Verified': 30146, 'Pending': 2632} | unexpected_kyc=None | delhi_ncr_geo_flags=1711
+[09_portfolio_holdings] raw=322 -> clean=322 | invalid_dropped=0 | dups_dropped=0 | weight_gt_10pct_rows=149 | scheme_weight_sum_range=99.98%..100.02%
+[10_benchmark_indices] raw=8050 -> clean=8050 | invalid_dropped=0 | dups_dropped=0 | unique_indices=['BSE_SMALLCAP', 'CRISIL_GILT', 'CRISIL_LIQUID', 'NIFTY100', 'NIFTY50', 'NIFTY500', 'NIFTY_MIDCAP150']
+
+Saved 10 cleaned CSVs to data/processed/

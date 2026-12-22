@@ -1,0 +1,132 @@
+=== DAY 2 SQL QUERY VERIFICATION (10 queries) ===
+
+--------------------------------------------------------------------------------
+QUERY 1 | ROWS RETURNED: 5
+ amfi_code                                           scheme_name        fund_house    sub_category    plan  aum_crore  return_3yr_pct  expense_ratio_pct  morningstar_rating
+    148568 Mirae Asset Emerging Bluechip Fund - Regular - Growth    Mirae Asset MF Large & Mid Cap Regular      49046           14.56               1.52                   5
+    120842         Kotak Emerging Equity Fund - Regular - Growth Kotak Mahindra MF         Mid Cap Regular      47469           18.23               1.56                   4
+    118634        Nippon India Small Cap Fund - Regular - Growth   Nippon India MF       Small Cap Regular      43630           20.15               1.53                   4
+    149322            DSP Top 100 Equity Fund - Regular - Growth   DSP Mutual Fund       Large Cap Regular      41828           12.82               1.54                   5
+    102886                   UTI Mid Cap Fund - Regular - Growth   UTI Mutual Fund         Mid Cap Regular      41728           15.61               1.51                   5
+
+--------------------------------------------------------------------------------
+QUERY 2 | ROWS RETURNED: 2120
+year_month  amfi_code                                        scheme_name  avg_nav  min_nav  max_nav  trading_days
+   2022-01     100016          HDFC Top 100 Fund - Regular Plan - Growth 512.5353 503.8641 521.7239            21
+   2022-01     100025       HDFC Short Term Debt Fund - Regular - Growth  26.2651  26.1366  26.4450            21
+   2022-01     100033 HDFC Mid-Cap Opportunities Fund - Regular - Growth 104.8849 102.6627 107.3758            21
+   2022-01     101206      ABSL Frontline Equity Fund - Regular - Growth 310.2722 304.0480 316.4175            21
+   2022-01     101207             ABSL Small Cap Fund - Regular - Growth  38.7061  37.0665  39.8405            21
+   2022-01     101208                ABSL Liquid Fund - Regular - Growth 311.6351 310.6977 312.8614            21
+   2022-01     102885         UTI Nifty 50 Index Fund - Regular - Growth  91.1532  89.8728  92.3366            21
+   2022-01     102886                UTI Mid Cap Fund - Regular - Growth 122.6575 119.2905 126.0772            21
+   2022-01     102887              UTI Flexi Cap Fund - Regular - Growth 183.2877 176.7427 191.0721            21
+   2022-01     118632     Nippon India Large Cap Fund - Regular - Growth  43.9918  42.8033  46.1245            21
+
+--------------------------------------------------------------------------------
+QUERY 3 | ROWS RETURNED: 48
+  month  sip_inflow_crore  prev_year_inflow_cr  reported_yoy_pct  computed_yoy_pct  diff_pct_pts  active_sip_accounts_crore  sip_aum_lakh_crore
+2022-01             11517                  NaN               NaN               NaN           NaN                       4.91                4.80
+2022-02             11438                  NaN               NaN               NaN           NaN                       4.93                4.85
+2022-03             12328                  NaN               NaN               NaN           NaN                       5.09                5.01
+2022-04             11863                  NaN               NaN               NaN           NaN                       5.48                5.12
+2022-05             12286                  NaN               NaN               NaN           NaN                       5.55                5.15
+2022-06             12276                  NaN               NaN               NaN           NaN                       5.60                5.18
+2022-07             12140                  NaN               NaN               NaN           NaN                       5.65                5.25
+2022-08             12694                  NaN               NaN               NaN           NaN                       5.71                5.31
+2022-09             12976                  NaN               NaN               NaN           NaN                       5.80                5.41
+2022-10             13040                  NaN               NaN               NaN           NaN                       5.93                5.55
+
+--------------------------------------------------------------------------------
+QUERY 4 | ROWS RETURNED: 12
+         state  txn_count  sip_inr  lumpsum_inr  redemption_inr  net_flow_inr  avg_ticket_inr  geo_anomaly_rows
+Madhya Pradesh       2931 20682243    183806278       103823972     100664549        105190.0                 0
+       Gujarat       2780 18378904    180937488        99042548     100273844        107323.0                 0
+     Telangana       2718 18620216    174342979        97256089      95707106        106777.0                 0
+         Delhi       2677 17113608    174727166        97792630      94048144        108193.0              1711
+        Punjab       2965 20140064    184112492       111527903      92724653        106503.0                 0
+   Maharashtra       2524 16445629    164223474        88844377      91824726        106780.0                 0
+     Rajasthan       2577 16544233    175496460       106605129      85435564        115889.0                 0
+       Haryana       2736 18176696    163339018        98118640      83397074        102206.0                 0
+ Uttar Pradesh       2695 17534858    165609025       102224990      80918893        105888.0                 0
+    Tamil Nadu       2806 18404368    177713963       119058906      77059425        112323.0                 0
+
+--------------------------------------------------------------------------------
+QUERY 5 | ROWS RETURNED: 14
+ amfi_code                                          scheme_name          fund_house category   sub_category    plan  expense_ratio_pct  return_3yr_pct  sharpe_ratio  aum_crore
+    118636 Nippon India Gilt Securities Fund - Regular - Growth     Nippon India MF     Debt           Gilt Regular               0.55            5.31          1.33      30030
+    100025         HDFC Short Term Debt Fund - Regular - Growth    HDFC Mutual Fund     Debt Short Duration Regular               0.56            7.37          1.84      27953
+    120844                 Kotak Liquid Fund - Regular - Growth   Kotak Mahindra MF     Debt         Liquid Regular               0.60            6.18          6.18      27623
+    119552             SBI Bluechip Fund - Direct Plan - Growth     SBI Mutual Fund   Equity      Large Cap  Direct               0.66           11.30          0.81       1231
+    118633        Nippon India Large Cap Fund - Direct - Growth     Nippon India MF   Equity      Large Cap  Direct               0.72           12.33          0.88      39475
+    119599            SBI Small Cap Fund - Direct Plan - Growth     SBI Mutual Fund   Equity      Small Cap  Direct               0.72           23.14          0.93      36061
+    120507             ICICI Pru Liquid Fund - Regular - Growth ICICI Prudential MF     Debt         Liquid Regular               0.74            7.68          7.68      39116
+    119093                 Axis Bluechip Fund - Direct - Growth    Axis Mutual Fund   Equity      Large Cap  Direct               0.75           12.14          0.87      15866
+    119120         SBI Magnum Gilt Fund - Regular Plan - Growth     SBI Mutual Fund     Debt           Gilt Regular               0.77            6.07          1.52      24101
+    125498    HDFC Mid-Cap Opportunities Fund - Direct - Growth    HDFC Mutual Fund   Equity        Mid Cap  Direct               0.78           15.29          0.80      18792
+
+--------------------------------------------------------------------------------
+QUERY 6 | ROWS RETURNED: 7
+                      base_name          fund_house sub_category  reg_ter_pct  dir_ter_pct  ter_saving_pct  reg_3yr_pct  dir_3yr_pct  dir_minus_reg_3yr_pct  reg_bench_3yr  dir_bench_3yr           consistency_status
+             Axis Bluechip Fund    Axis Mutual Fund    Large Cap         1.64         0.75            0.89        11.84        12.14                   0.30          10.43          10.71                       Normal
+HDFC Mid-Cap Opportunities Fund    HDFC Mutual Fund      Mid Cap         1.38         0.78            0.60        16.58        15.29                  -1.29          15.63          14.39 ANOMALY: Direct < Regular 3Y
+              HDFC Top 100 Fund    HDFC Mutual Fund    Large Cap         1.55         0.92            0.63        14.84        13.38                  -1.46          14.06          12.25 ANOMALY: Direct < Regular 3Y
+        ICICI Pru Bluechip Fund ICICI Prudential MF    Large Cap         1.42         0.80            0.62        11.54        14.41                   2.87          10.88          13.53                       Normal
+    Nippon India Large Cap Fund     Nippon India MF    Large Cap         1.51         0.72            0.79        14.00        12.33                  -1.67          13.14          10.63 ANOMALY: Direct < Regular 3Y
+              SBI Bluechip Fund     SBI Mutual Fund    Large Cap         1.54         0.66            0.88        12.36        11.30                  -1.06          11.49           9.52 ANOMALY: Direct < Regular 3Y
+             SBI Small Cap Fund     SBI Mutual Fund    Small Cap         1.43         0.72            0.71        23.39        23.14                  -0.25          22.16          22.01 ANOMALY: Direct < Regular 3Y
+
+--------------------------------------------------------------------------------
+QUERY 7 | ROWS RETURNED: 10
+              fund_house start_date  start_aum_cr   end_date  end_aum_cr  abs_growth_cr  growth_pct  latest_market_share_pct  latest_num_schemes
+         SBI Mutual Fund 2022-03-31        605000 2025-12-31     1250000         645000      106.61                    19.92                 186
+     ICICI Prudential MF 2022-03-31        465000 2025-12-31     1074000         609000      130.97                    17.12                 216
+        HDFC Mutual Fund 2022-03-31        435000 2025-12-31      930000         495000      113.79                    14.82                 195
+         Nippon India MF 2022-03-31        270000 2025-12-31      700000         430000      159.26                    11.16                 177
+       Kotak Mahindra MF 2022-03-31        270000 2025-12-31      580000         310000      114.81                     9.24                 168
+Aditya Birla Sun Life MF 2022-03-31        278000 2025-12-31      460000         182000       65.47                     7.33                 199
+         UTI Mutual Fund 2022-03-31        230000 2025-12-31      410000         180000       78.26                     6.53                 142
+        Axis Mutual Fund 2022-03-31        250000 2025-12-31      350000         100000       40.00                     5.58                  95
+          Mirae Asset MF 2022-03-31        105000 2025-12-31      290000         185000      176.19                     4.62                  56
+         DSP Mutual Fund 2022-03-31        110000 2025-12-31      230000         120000      109.09                     3.67                  88
+
+--------------------------------------------------------------------------------
+QUERY 8 | ROWS RETURNED: 8
+city_tier payment_mode  txn_count  pct_of_txns  gross_amount_inr  net_flow_inr  avg_ticket_inr  avg_income_lakh
+      B30  Net Banking       2802         8.55         309259652      84734812        110371.0            24.80
+      B30       Cheque       2809         8.57         303575635     102598177        108072.0            26.26
+      B30          UPI       2684         8.19         299343777      92146461        111529.0            25.09
+      B30      Mandate       2764         8.43         290146576      73831256        104973.0            25.56
+      T30          UPI       5470        16.69         588897244     156310672        107659.0            26.64
+      T30       Cheque       5419        16.53         588643583     187858839        108626.0            26.36
+      T30  Net Banking       5448        16.62         584232971     163006601        107238.0            27.14
+      T30      Mandate       5382        16.42         557480992     172042630        103582.0            26.11
+
+--------------------------------------------------------------------------------
+QUERY 9 | ROWS RETURNED: 14
+        sector  schemes_holding  holding_positions  total_market_value_cr  avg_weight_pct  max_single_weight_pct  positions_above_10pct
+       Banking               30                 60               62840.29           10.87                  28.61                     31
+            IT               27                 40               38477.11           11.39                  38.18                     25
+        Pharma               22                 38               34606.10           10.72                  35.07                     16
+    Automobile               26                 33               34296.97            9.81                  26.07                     13
+     Utilities               19                 24               25108.63           11.06                  28.95                     10
+Infrastructure               18                 22               22433.39            8.73                  20.94                      6
+          FMCG               19                 21               21151.15           10.91                  23.17                     11
+       Telecom               15                 15               16051.45            9.71                  30.44                      5
+        Energy               13                 13               15286.54            9.07                  16.50                      4
+   Diversified               14                 14               13897.79           12.09                  28.25                      7
+
+--------------------------------------------------------------------------------
+QUERY 10 | ROWS RETURNED: 12
+category    sub_category  num_schemes  total_aum_cr  avg_1yr_pct  avg_3yr_pct  avg_5yr_pct  avg_alpha  avg_sharpe  avg_sortino  avg_std_dev_pct  avg_max_drawdown_pct
+  Equity       Small Cap            6        197232        22.26        21.69        21.90       1.03        0.87         1.38             25.0                -20.68
+  Equity         Mid Cap            7        198984        15.98        16.59        17.52       1.17        0.87         1.35             19.0                -23.21
+  Equity       Flexi Cap            2         52924        16.59        15.50        14.64       1.82        0.97         1.47             16.0                -15.82
+  Equity           Value            1          2571        16.67        14.76        12.60       0.55        0.98         1.50             15.0                -21.89
+  Equity Large & Mid Cap            1         49046        14.91        14.56        15.68       1.70        0.91         1.55             16.0                -33.15
+  Equity            ELSS            1          2989        11.16        13.58        14.26       0.54        0.80         1.03             17.0                -22.62
+  Equity       Large Cap           14        324466        13.72        12.99        13.32       1.25        0.93         1.43             14.0                -21.46
+  Equity           Index            1          7350        13.76        12.10        11.31       0.93        0.93         1.29             13.0                -24.42
+  Equity       Index/ETF            1         20284        10.14        11.77        12.31       1.80        0.91         1.24             13.0                -26.75
+    Debt  Short Duration            1         27953         6.83         7.37         6.41       1.98        1.84         2.79              4.0                 -6.01
+
